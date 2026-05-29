@@ -1,0 +1,4 @@
+interface:
+  display_name: "抖音转 Seedance"
+  short_description: "把抖音短视频拆解为可复刻的 Seedance 2.0 分镜提示词。"
+  default_prompt: "给我一个抖音短视频链接或视频内容说明，我会分析画面、人物、动作、镜头、声音和节奏，并输出适合 Seedance 2.0 的分段提示词。"
