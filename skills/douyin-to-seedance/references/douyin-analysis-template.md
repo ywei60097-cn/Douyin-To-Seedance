@@ -66,6 +66,21 @@ Identify:
 - Payoff: final reveal, punchline, result, product benefit, or CTA
 - Repeatable format: the structural idea that can be reused without copying unnecessary details
 
+## Long Narrative Ad Pattern
+
+Use this for videos longer than 45 seconds, especially emotional brand ads, family stories, product films, or one-location stories.
+
+Extract:
+
+- Fixed motif: repeated POV, static frame, hero prop, location, product, or visual metaphor
+- Time progression: child to adult, morning to night, meal to meal, seasons, life stages, or repeated rituals
+- Character arc: who changes, what conflict appears, what reconciliation or product benefit resolves it
+- Product role: background prop, emotional trigger, functional helper, final reveal, or brand memory point
+- Composition continuity: camera position, frame-within-frame, lighting transition, table/room layout, recurring object placement
+- Compression plan: how to condense the long story into <=15s segments without losing the emotional logic
+
+When the video uses a fixed camera position, preserve that position as a high-priority constraint. For example: "camera stays inside microwave looking outward through the open door" is more important than secondary props.
+
 ## Segmentation Rules
 
 Seedance output target is at most 15 seconds per prompt.
@@ -73,6 +88,6 @@ Seedance output target is at most 15 seconds per prompt.
 - 0-15s source: one prompt.
 - 16-30s source: two prompts.
 - 31-45s source: three prompts.
-- Longer videos: continue in 10-15s story units.
+- Longer videos: continue in 10-15s story units, but for narrative ads prefer 4-8 emotional beats over many tiny timestamp slices.
 
 Prefer segment boundaries at cuts, scene changes, before/after reveals, dialogue turns, or major action beats. Include continuity notes between segments.

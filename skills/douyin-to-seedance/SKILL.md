@@ -32,6 +32,7 @@ Keep outputs practical. The user usually wants prompts they can paste into Seeda
    - For videos up to 15s: produce one complete Seedance prompt.
    - For videos longer than 15s: split into multiple scripts, each <=15s, preserving narrative continuity.
    - Prefer natural story beats over equal time slices. Keep a hook, development beat, and payoff where possible.
+   - For long narrative ads, identify the fixed motif first: recurring camera position, hero prop, repeated composition, time passage, emotional arc, product reveal, and final brand memory point. Segment by emotional beats, not by equal timestamps.
 5. Convert each segment to Seedance 2.0 prompt language:
    - Use concrete nouns and verbs. Avoid vague adjectives without visual anchors.
    - Specify subject, action, scene, camera, lighting, style, rhythm, audio, text/subtitle needs, and negative constraints.
@@ -52,6 +53,7 @@ Read only what is needed:
 - Distinguish `observed`, `provided by user`, and `inferred` details.
 - If relying on screenshots or a transcript instead of video playback, say so briefly.
 - If the video itself displays a prompt, explain whether the output is extracted, reconstructed, or visually rebuilt.
+- If no embedded prompt exists, state that the prompt is visually rebuilt from observed frames and list the evidence level.
 - If music or voiceover is not available, write visual prompts first and mark audio as optional/recommended.
 - If a prompt would recreate a private person too specifically, generalize identity while preserving public-facing creative structure.
 - Keep copyrighted song lyrics out of generated prompts unless the user provides very short allowed excerpts; otherwise describe the music mood.
